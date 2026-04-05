@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="description" content="Shivansh Krashi Seva Kendra - AI-Powered Agriculture Platform. Premium seeds, fertilizers & pesticides from Pioneer, Crystal & Bayer. Get smart farming advice from our AI advisor." />
+    <meta name="keywords" content="agriculture, farming, seeds, fertilizers, pesticides, Pioneer, Crystal, Bayer, AI farming advisor, crop advice" />
+    <meta name="author" content="Suresh Chand Sharma" />
+    <meta name="theme-color" content="#050505" />
+    <meta property="og:title" content="Shivansh Krashi Seva Kendra - AI Farming Advisor" />
+    <meta property="og:description" content="Your trusted partner for smart, modern farming. Premium products & AI-powered crop advice." />
+    <meta property="og:type" content="website" />
+    <title>Shivansh Krashi Seva Kendra | AI-Powered Agriculture Platform</title>
+    <style>
+      body { background-color: #050505; margin: 0; }
+      #root-loader {
+        position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+        background: #050505; z-index: 9999;
+      }
+      #root-loader .spinner {
+        width: 40px; height: 40px; border: 3px solid rgba(0,255,156,0.15);
+        border-top-color: #00FF9C; border-radius: 50%;
+        animation: spin 0.8s linear infinite;
+      }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </head>
+  <body>
+    <div id="root-loader"><div class="spinner"></div></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      // Hide loader when React mounts
+      window.addEventListener('DOMContentLoaded', () => {
+        setTimeout(() => {
+          const loader = document.getElementById('root-loader');
+          if (loader) loader.style.display = 'none';
+        }, 1500);
+      });
+    </script>
+  </body>
+</html>
